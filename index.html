@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DG_AceK | プロフィール</title>
+<meta name="description" content="DG_AceKのプロフィールとSNSリンク。TwitchでVALORANTを配信しています。">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#dfe8f7; --panel:#f5f8fd; --text:#1d2845; --moss:#2157a8; --bark:#162f63; --on:#fff; color-scheme: light; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f182e; --panel:#19264a; --text:#e6edfa; --moss:#9cc2ff; --bark:#86d8ec; --on:#0f182e; color-scheme: dark; }
+  }
+  * { box-sizing: border-box; margin: 0; }
+  /* 背景画像は、このファイルと同じ場所に background.jpg という名前で置く */
+  body::before { content: ""; position: fixed; inset: 0; z-index: -1; background: linear-gradient(rgba(0,0,0,.25), rgba(0,0,0,.25)), url("background.jpg") center / cover no-repeat; }
+  body { min-height: 100vh; background: var(--bg); color: var(--text); font-family: "Zen Maru Gothic", sans-serif; line-height: 1.8; padding: 40px 20px; }
+  main { max-width: 440px; margin: 0 auto; text-align: center; }
+  header { background: var(--panel); border-radius: 220px 220px 20px 20px; padding: 40px 24px 28px; }
+  /* アイコン画像を使う場合は、下の「A」を <img src="icon.png" alt=""> に置き換える */
+  .icon { width: 160px; height: 160px; margin: 0 auto 16px; border-radius: 50%; background: var(--moss); color: var(--on); display: grid; place-items: center; font-size: 56px; font-weight: 700; overflow: hidden; }
+  .icon img { width: 100%; height: 100%; object-fit: cover; }
+  h1 { font-size: 2rem; overflow-wrap: anywhere; }
+  .bio { margin-top: 12px; }
+  section { margin-top: 16px; padding: 18px; background: var(--panel); border-radius: 14px; }
+  h2 { font-size: 1rem; color: var(--moss); }
+  nav { margin-top: 24px; display: grid; gap: 14px; }
+  nav a { display: block; padding: 14px; border-radius: 14px; text-decoration: none; font-weight: 700; font-size: 1.1rem; background: var(--moss); color: var(--on); }
+  nav a + a { background: var(--bark); }
+  nav a span { display: block; font-size: .85rem; font-weight: 400; }
+  nav a:hover { filter: brightness(1.1); }
+  nav a:focus-visible { outline: 3px solid var(--text); outline-offset: 3px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="icon"><img src="icon.jpg" alt="ユニフォーム姿の背中"></div>
+    <h1>DG_AceK</h1>
+    <!-- 自己紹介文はここを書き換える -->
+    <p class="bio">TwitchでVALORANTの配信をしています。<br>ゲーム、野球、競馬、猫が好きです。<br>何卒よろしくお願いいたします。</p>
+  </header>
+  <section>
+    <h2>配信スケジュール</h2>
+    <p>週1〜2回（水・金・土のどこか）<br>21:00〜</p>
+  </section>
+  <section>
+    <h2>VALORANT以外で遊ぶゲーム</h2>
+    <p>原神、プロスピ、モンスト、雀魂、ウマ娘 など</p>
+  </section>
+  <nav aria-label="SNSリンク">
+    <a href="https://www.twitch.tv/acek1801" target="_blank" rel="noopener">Twitch<span>配信を見る</span></a>
+    <a href="https://www.youtube.com/@DG_AceK" target="_blank" rel="noopener">YouTube<span>動画を見る</span></a>
+    <a href="https://x.com/twitch_acek1801" target="_blank" rel="noopener">X<span>お知らせや日常をチェック</span></a>
+  </nav>
+</main>
+</body>
+</html>
